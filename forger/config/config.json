@@ -1,0 +1,12 @@
+{
+    "database": {
+        "driver": "sqlite",
+        "path": "database/forger.db"
+    },
+    "app": {
+        "name": "Forger Project"
+    },
+    "jwt": {
+        "secret": "YOUR_SUPER_SECRET_KEY_CHANGE_IN_PRODUCTION"
+    }
+}

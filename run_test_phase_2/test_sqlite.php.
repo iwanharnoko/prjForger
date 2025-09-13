@@ -1,0 +1,21 @@
+<?php
+
+try {
+    $dbPath = '/tmp/test_db.sqlite';
+    echo "Attempting to connect to: " . $dbPath . "\n";
+    
+    // Membuat koneksi PDO SQLite secara langsung
+    $pdo = new PDO('sqlite:' . $dbPath);
+    
+    // Set attribute untuk menampilkan error
+    $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+    
+    echo "SUCCESS! SQLite connection established and database file created/opened.\n";
+    
+    // Membersihkan file tes setelah berhasil
+    unlink($dbPath);
+    echo "Cleanup successful. Test file removed.\n";
+    
+} catch (Exception $e) {
+    echo "ERROR! Connection failed: " . $e->getMessage() . "\n";
+}

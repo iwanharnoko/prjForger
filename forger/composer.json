@@ -1,0 +1,23 @@
+{
+    "name": "forger/application",
+    "description": "The Forger Project: A modular PHP application core.",
+    "type": "project",
+    "license": "proprietary",
+    "autoload": {
+        "psr-4": {
+            "Forger\\": "",
+            "Forger\\Core\\": "core/",
+            "Forger\\Plugins\\": "plugins/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Your Name",
+            "email": "your@email.com"
+        }
+    ],
+    "require": {
+        "php-di/php-di": "^7.0",
+        "firebase/php-jwt": "^6.11"
+    }
+}
